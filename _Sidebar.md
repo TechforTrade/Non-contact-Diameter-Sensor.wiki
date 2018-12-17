@@ -4,7 +4,7 @@
 
 **Build Documentation:**
 * [Overview and BOM](https://github.com/TechforTrade/Non-contact-Diameter-Sensor/wiki/Overview-and-BOM)
-* [Non-contact Diameter Sensor](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Non-contact-Diameter-Sensor)
+* [Non-contact Diameter Sensor](https://github.com/TechforTrade/Non-contact-Diameter-Sensor/wikiNon-contact-Diameter-Sensor)
 
 
 **Firmware Installation, Calibration and Use**
