@@ -12,12 +12,12 @@ This page describes how you might make the parts for the Non-contact Diameter Se
 ***
 
 ## Making the Diameter Sensor Cross Bar
-<img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Diameter Sensor Cross Bar.jpg" width="400" alt="Diameter Sensor Cross Bar">
+<img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Diameter Sensor Cross Bar.jpg" width="400" alt="Diameter Sensor Cross Bar">
 <!-- Start Made Parts - Diameter Sensor Cross Bar description -->
 <!-- End Made Parts - Diameter Sensor Cross Bar description -->
 
 ### Drawings
-<img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Diameter Sensor Cross Bar Drawing 0.jpg" width="400" alt="Diameter Sensor Cross Bar-Drawing-0">
+<img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Diameter Sensor Cross Bar Drawing 0.jpg" width="400" alt="Diameter Sensor Cross Bar-Drawing-0">
 
 ### Tools
 <table> 
@@ -29,47 +29,47 @@ This page describes how you might make the parts for the Non-contact Diameter Se
 <!-- Start Made Parts - Diameter Sensor Cross Bar auto generated tools -->
   <tr>
     <td>1</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Combination%20Square.jpg" width="100" alt="Combination Square"></td>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Tools/Combination%20Square.jpg" width="100" alt="Combination Square"></td>
     <td>Combination Square</td>
   </tr>
   <tr>
     <td>2</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Centre%20Punch.jpg" width="100" alt="Center Punch"></td>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Tools/Centre%20Punch.jpg" width="100" alt="Center Punch"></td>
     <td>Center Punch</td>
   </tr>
   <tr>
     <td>3</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Digital%20Calipers.jpg" width="100" alt="Digital Calipers"></td>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Tools/Digital%20Calipers.jpg" width="100" alt="Digital Calipers"></td>
     <td>Digital Calipers</td>
   </tr>
   <tr>
     <td>4</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Bit.jpg" width="100" alt="Drill Bit - 1-2 in"></td>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Tools/Drill%20Bit.jpg" width="100" alt="Drill Bit - 1-2 in"></td>
     <td>Drill Bit - 1-2 in</td>
   </tr>
   <tr>
     <td>5</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Drill%20Press.jpg" width="100" alt="Drill Press"></td>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Tools/Drill%20Press.jpg" width="100" alt="Drill Press"></td>
     <td>Drill Press</td>
   </tr>
   <tr>
     <td>6</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/File%20-%20Flat.jpg" width="100" alt="File - Flat"></td>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Tools/File%20-%20Flat.jpg" width="100" alt="File - Flat"></td>
     <td>File - Flat</td>
   </tr>
   <tr>
     <td>7</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/4FlutedCountersink.jpg" width="100" alt="Countersink bit"></td>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Tools/4FlutedCountersink.jpg" width="100" alt="Countersink bit"></td>
     <td>Countersink bit</td>
   </tr>
   <tr>
     <td>8</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Scribe.png" width="100" alt="Scriber"></td>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Tools/Scribe.png" width="100" alt="Scriber"></td>
     <td>Scriber</td>
   </tr>
   <tr>
     <td>9</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Hacksaw.jpg" width="100" alt="Hacksaw"></td>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Tools/Hacksaw.jpg" width="100" alt="Hacksaw"></td>
     <td>Hacksaw</td>
   </tr>
 <!-- End Made Parts - Diameter Sensor Cross Bar auto generated tools -->
@@ -82,12 +82,12 @@ This page describes how you might make the parts for the Non-contact Diameter Se
 ***
 
 ## Making the Window
-<img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Window.jpg" width="400" alt="Window">
+<img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Window.jpg" width="400" alt="Window">
 <!-- Start Made Parts - Window description -->
 <!-- End Made Parts - Window description -->
 
 ### Drawings
-<img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Window Drawing 0.jpg" width="400" alt="Window-Drawing-0">
+<img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Window Drawing 0.jpg" width="400" alt="Window-Drawing-0">
 
 ### Tools
 <table> 
@@ -99,7 +99,7 @@ This page describes how you might make the parts for the Non-contact Diameter Se
 <!-- Start Made Parts - Window auto generated tools -->
   <tr>
     <td>1</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/glass%20cutter.jpg" width="100" alt="Glass Cutter"></td>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Tools/glass%20cutter.jpg" width="100" alt="Glass Cutter"></td>
     <td>Glass Cutter</td>
   </tr>
 <!-- End Made Parts - Window auto generated tools -->
@@ -112,12 +112,12 @@ This page describes how you might make the parts for the Non-contact Diameter Se
 ***
 
 ## Making the Polarizing Filter
-<img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Polarizing Filter.jpg" width="400" alt="Polarizing Filter">
+<img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Polarizing Filter.jpg" width="400" alt="Polarizing Filter">
 <!-- Start Made Parts - Polarizing Filter description -->
 <!-- End Made Parts - Polarizing Filter description -->
 
 ### Drawings
-<img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Polarizing Filter Drawing 0.jpg" width="400" alt="Polarizing Filter-Drawing-0">
+<img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Polarizing Filter Drawing 0.jpg" width="400" alt="Polarizing Filter-Drawing-0">
 
 ### Tools
 <table> 
@@ -129,7 +129,7 @@ This page describes how you might make the parts for the Non-contact Diameter Se
 <!-- Start Made Parts - Polarizing Filter auto generated tools -->
   <tr>
     <td>1</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Scissors.jpg" width="100" alt="Scissors"></td>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Tools/Scissors.jpg" width="100" alt="Scissors"></td>
     <td>Scissors</td>
   </tr>
 <!-- End Made Parts - Polarizing Filter auto generated tools -->

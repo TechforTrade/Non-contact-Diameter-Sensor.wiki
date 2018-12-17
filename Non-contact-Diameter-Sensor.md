@@ -6,7 +6,7 @@ Place your additions outside of Begin
 and End comments.
 -->
 <!-- Begin script generated assembly image -->
-<img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Non-contact Diameter Sensor.jpg" width="400" alt="Non-contact Diameter Sensor"><!-- End script generated assembly image -->
+<img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Non-contact Diameter Sensor.jpg" width="400" alt="Non-contact Diameter Sensor"><!-- End script generated assembly image -->
 <!-- Begin descrtiption of assembly -->
 <!-- End description of assembly -->
 ***
@@ -23,7 +23,7 @@ and End comments.
   </tr>
 <!-- Begin scripted BOM table rows -->
   <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Diameter%20Sensor%20Cross%20Bar.jpg" width="100" alt="Diameter Sensor Cross Bar"></td>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Diameter%20Sensor%20Cross%20Bar.jpg" width="100" alt="Diameter Sensor Cross Bar"></td>
     <td>Diameter Sensor Cross Bar</td>
     <td></td>
     <td>Made</td>
@@ -31,7 +31,7 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Polarizing%20Filter.jpg" width="100" alt="Polarizing Filter"></td>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Polarizing%20Filter.jpg" width="100" alt="Polarizing Filter"></td>
     <td>Polarizing Filter</td>
     <td></td>
     <td>Made</td>
@@ -39,7 +39,7 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Window.jpg" width="100" alt="Window"></td>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Window.jpg" width="100" alt="Window"></td>
     <td>Window</td>
     <td></td>
     <td>Made</td>
@@ -47,7 +47,7 @@ and End comments.
     <td>2</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Back%20Cover%20Laser%20Side.jpg" width="100" alt="Back Cover Laser Side"></td>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Back%20Cover%20Laser%20Side.jpg" width="100" alt="Back Cover Laser Side"></td>
     <td>Back Cover Laser Side</td>
     <td></td>
     <td>Printed</td>
@@ -55,7 +55,7 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Back%20Cover%20Sensor%20Side.jpg" width="100" alt="Back Cover Sensor Side"></td>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Back%20Cover%20Sensor%20Side.jpg" width="100" alt="Back Cover Sensor Side"></td>
     <td>Back Cover Sensor Side</td>
     <td></td>
     <td>Printed</td>
@@ -63,7 +63,7 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Front%20Cover%20Laser%20Side.jpg" width="100" alt="Front Cover Laser Side"></td>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Front%20Cover%20Laser%20Side.jpg" width="100" alt="Front Cover Laser Side"></td>
     <td>Front Cover Laser Side</td>
     <td></td>
     <td>Printed</td>
@@ -71,7 +71,7 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Front%20Cover%20Sensor%20Side.jpg" width="100" alt="Front Cover Sensor Side"></td>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Front%20Cover%20Sensor%20Side.jpg" width="100" alt="Front Cover Sensor Side"></td>
     <td>Front Cover Sensor Side</td>
     <td></td>
     <td>Printed</td>
@@ -79,7 +79,7 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Laser%20Clamp%20A.jpg" width="100" alt="Laser Clamp A"></td>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Laser%20Clamp%20A.jpg" width="100" alt="Laser Clamp A"></td>
     <td>Laser Clamp A</td>
     <td></td>
     <td>Printed</td>
@@ -87,7 +87,7 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Laser%20Clamp%20B.jpg" width="100" alt="Laser Clamp B"></td>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Laser%20Clamp%20B.jpg" width="100" alt="Laser Clamp B"></td>
     <td>Laser Clamp B</td>
     <td></td>
     <td>Printed</td>
@@ -95,7 +95,7 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Laser%20Mount.jpg" width="100" alt="Laser Mount"></td>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Laser%20Mount.jpg" width="100" alt="Laser Mount"></td>
     <td>Laser Mount</td>
     <td></td>
     <td>Printed</td>
@@ -103,7 +103,7 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Laser%20Side.jpg" width="100" alt="Laser Side"></td>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Laser%20Side.jpg" width="100" alt="Laser Side"></td>
     <td>Laser Side</td>
     <td></td>
     <td>Printed</td>
@@ -111,7 +111,7 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Sensor%20Side.jpg" width="100" alt="Sensor Side"></td>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Sensor%20Side.jpg" width="100" alt="Sensor Side"></td>
     <td>Sensor Side</td>
     <td></td>
     <td>Printed</td>
@@ -119,7 +119,7 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Electronics%20for%20Non-Contact%20Diameter%20Sensor.jpg" width="100" alt="Electronics for Non-Contact Diameter Sensor"></td>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Electronics%20for%20Non-Contact%20Diameter%20Sensor.jpg" width="100" alt="Electronics for Non-Contact Diameter Sensor"></td>
     <td>Electronics for Non-Contact Diameter Sensor</td>
     <td></td>
     <td>Purchased</td>
@@ -127,7 +127,7 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Laser.jpg" width="100" alt="Laser"></td>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Laser.jpg" width="100" alt="Laser"></td>
     <td>Laser</td>
     <td>5v laser diode with lens removed</td>
     <td>Purchased</td>
@@ -135,7 +135,7 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Lens.jpg" width="100" alt="Lens"></td>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Lens.jpg" width="100" alt="Lens"></td>
     <td>Lens</td>
     <td>Google Cardboard lens F.L. 50mm</td>
     <td>Purchased</td>
@@ -143,7 +143,7 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Nut%20M3.jpg" width="100" alt="Nut M3"></td>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Nut%20M3.jpg" width="100" alt="Nut M3"></td>
     <td>Nut M3</td>
     <td></td>
     <td>Purchased</td>
@@ -151,7 +151,7 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Sheet%20Metal%20Screw%20no%206%205-8%20in%20long.jpg" width="100" alt="Sheet Metal Screw no 6 5-8 in long"></td>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Sheet%20Metal%20Screw%20no%206%205-8%20in%20long.jpg" width="100" alt="Sheet Metal Screw no 6 5-8 in long"></td>
     <td>Sheet Metal Screw no 6 5-8 in long</td>
     <td></td>
     <td>Purchased</td>
@@ -159,7 +159,7 @@ and End comments.
     <td>34</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Socket%20Cap%20Screw%20M3%20by%2035%20mm%20Long.jpg" width="100" alt="Socket Cap Screw M3 by 35 mm Long"></td>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Socket%20Cap%20Screw%20M3%20by%2035%20mm%20Long.jpg" width="100" alt="Socket Cap Screw M3 by 35 mm Long"></td>
     <td>Socket Cap Screw M3 by 35 mm Long</td>
     <td></td>
     <td>Purchased</td>
@@ -167,7 +167,7 @@ and End comments.
     <td>1</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Washer%20M3.jpg" width="100" alt="Washer M3"></td>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Washer%20M3.jpg" width="100" alt="Washer M3"></td>
     <td>Washer M3</td>
     <td></td>
     <td>Purchased</td>
@@ -187,37 +187,37 @@ and End comments.
 <!-- Begin scripted Tools For Assembly table rows -->
   <tr>
     <td>1</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Allen%20Key.jpg" width="100" alt="Allen Key 2.5 mm"></td>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Tools/Allen%20Key.jpg" width="100" alt="Allen Key 2.5 mm"></td>
     <td>Allen Key 2.5 mm</td>
   </tr>
   <tr>
     <td>2</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Digital%20Calipers.jpg" width="100" alt="Digital Calipers"></td>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Tools/Digital%20Calipers.jpg" width="100" alt="Digital Calipers"></td>
     <td>Digital Calipers</td>
   </tr>
   <tr>
     <td>3</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Epoxy.jpg" width="100" alt="Epoxy"></td>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Tools/Epoxy.jpg" width="100" alt="Epoxy"></td>
     <td>Epoxy</td>
   </tr>
   <tr>
     <td>4</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Hammer.jpg" width="100" alt="Hammer"></td>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Tools/Hammer.jpg" width="100" alt="Hammer"></td>
     <td>Hammer</td>
   </tr>
   <tr>
     <td>5</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Hot%20Glue%20Gun.png" width="100" alt="Hot glue gun"></td>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Tools/Hot%20Glue%20Gun.png" width="100" alt="Hot glue gun"></td>
     <td>Hot glue gun</td>
   </tr>
   <tr>
     <td>6</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/Phillips_screwdriver.jpg" width="100" alt="Screwdriver Phillips"></td>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Tools/Phillips_screwdriver.jpg" width="100" alt="Screwdriver Phillips"></td>
     <td>Screwdriver Phillips</td>
   </tr>
   <tr>
     <td>7</td>
-    <td><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Tools/wrench.jpg" width="100" alt="Wrench 5.5 mm"></td>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Tools/wrench.jpg" width="100" alt="Wrench 5.5 mm"></td>
     <td>Wrench 5.5 mm</td>
   </tr>
 <!-- End scripted Tools For Assembly table rows -->
@@ -225,7 +225,7 @@ and End comments.
 
 ## Making The Parts
 <!-- Begin scripted Making The Parts section -->
-Go to [Making the Non-contact Diameter Sensor Parts](https://github.com/TechforTrade/Thunderhead-Filament-Extruder/wiki/Making-the-Non-contact-Diameter-Sensor-Parts) for information on how to build the following parts:
+Go to [Making the Non-contact Diameter Sensor Parts](https://github.com/TechforTrade/Non-contact-Diameter-Sensor/wiki/Making-the-Non-contact-Diameter-Sensor-Parts) for information on how to build the following parts:
 * Diameter Sensor Cross Bar
 * Window
 * Polarizing Filter
@@ -233,7 +233,7 @@ Go to [Making the Non-contact Diameter Sensor Parts](https://github.com/TechforT
 
 ## Assembly
 <!-- Begin scripted assembly video image link -->
-<a href="https://www.youtube.com/watch?v=gDgsiz9CRek"><img src="https://github.com/TechforTrade/Thunderhead-Filament-Extruder/blob/master/img/Non-contact Diameter Sensor-Vid-Frame.jpg" alt="Non-contact Diameter Sensor Assembly Video" style="width:400px;height:300px;border:0;">
+<a href="https://www.youtube.com/watch?v=gDgsiz9CRek"><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Non-contact Diameter Sensor-Vid-Frame.jpg" alt="Non-contact Diameter Sensor Assembly Video" style="width:400px;height:300px;border:0;">
 <!-- End scripted assembly video image link -->
 
 <!-- Begin Steps section -->
