@@ -1,7 +1,92 @@
 The electronics for the diameter sensor are based around an Arduino Nano. It is powered using 12v and communicates with the master controller via IIC. 
 
-### BOM
-* **Arduino Nano** - Your basic Arduino Nano. No need to solder on the ICSP header unless you use it for programming.
-* **TSL1402R** - This is the sensor, a linear CCD array. Unfortunately it has been discontinued and may be difficult to find. A suitable alternative needs to be identified.
-* **Laser** - A 5v laser
-* **Stepper Driver** - The stepper driver is included both for calibration and so that the diameter sensor can be used to control a motor. On the filament extruder, it is used to control the outfeed rollers.
+## BOM
+
+<table>
+  <tr>
+    <th>Image</th>
+    <th>Name</th>
+    <th>Description</th>
+    <th>Source</th>
+    <th>Qty</th>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Arduino Nano.jpg" width="100" alt="Arduino Nano"></td>
+    <td>Arduino Nano</td>
+    <td>ICSP header not needed</td>
+    <td>Various</td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/tsl1402r.jpg" width="100" alt="TSL1402R"></td>
+    <td>TSL1402R</td>
+    <td>This is the sensor, a linear CCD array. Unfortunately it has been discontinued and may be difficult to find. A suitable alternative needs to be identified.</td>
+    <td>???</td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Laser.jpg" width="100" alt="Laser"></td>
+    <td>Laser</td>
+    <td>Low cost laser in a 12mm housing. I found that slightly more expensive line lasers seemed to work better. NOTE: The lens on the end of the laser must be removed so that the laser diverges.</td>
+    <td>ebay etc.</td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Stepper Driver.jpg" width="100" alt="Stepper Driver"></td>
+    <td>Stepper Driver</td>
+    <td>A Pololu A4966 or compatable stepper driver. The microstepping must wrok well. I have found that some of the cheap drivers don't hit on all microsteps!</td>
+    <td>ebay etc.</td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/7x2 Right Angle Header.jpg" width="100" alt="7x2 Right Angle Header"></td>
+    <td>7x2 Right Angle Header</td>
+    <td>In a pinch one might be made by bending extended leads on a two row female header. See CAD file.</td>
+    <td>Digikey</td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/2-pos 3.5mm Terminal block.jpg" width="100" alt="2-pos 3.5mm Terminal block"></td>
+    <td>2-pos 3.5mm Terminal block</td>
+    <td>Make sure they can link together to make a strip</td>
+    <td>ebay etc.</td>
+    <td>5</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/15-pos Female Header.jpg" width="100" alt="15-pos Female Header"></td>
+    <td>15-pos Female Header</td>
+    <td>For mounting the Arduino Nano</td>
+    <td>ebay etc.</td>
+    <td>2</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/8-pos Female Header.jpg" width="100" alt="8-pos Female Header"></td>
+    <td>8-pos Female Header</td>
+    <td>For mounting the Stepper Driver</td>
+    <td>ebay etc.</td>
+    <td>2</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Ceramic Capacitor 0.1uf.jpg" width="100" alt="Ceramic Capacitor 0.1uf"></td>
+    <td>Ceramic Capacitor 0.1uf</td>
+    <td></td>
+    <td>ebay etc.</td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/2-pos Male Header.jpg" width="100" alt="2-pos Male Header"></td>
+    <td>2-pos Male Header</td>
+    <td>Used as the water sensor. Don't solder to board</td>
+    <td>ebay etc.</td>
+    <td>1</td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Electronics Board.jpg" width="100" alt="Electronics Board"></td>
+    <td>Electronics Board</td>
+    <td>Single sided board. Use Eagle CAD files to make yourself or order from your favorite supplier</td>
+    <td>Various</td>
+    <td>1</td>
+  </tr>
+
+</table>
+
