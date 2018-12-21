@@ -18,7 +18,7 @@ The electronics for the diameter sensor are based around an Arduino Nano. It is 
     <td>1</td>
   </tr>
   <tr>
-    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/tsl1402r.jpg" width="100" alt="TSL1402R"></td>
+    <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/tsl1402r.png" width="100" alt="TSL1402R"></td>
     <td>TSL1402R</td>
     <td>This is the sensor, a linear CCD array. Unfortunately it has been discontinued and may be difficult to find. A suitable alternative needs to be identified.</td>
     <td>???</td>
