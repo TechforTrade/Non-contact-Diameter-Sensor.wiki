@@ -76,7 +76,7 @@ The electronics for the diameter sensor are based around an Arduino Nano. It is 
   <tr>
     <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/2-pos Male Header.jpg" width="100" alt="2-pos Male Header"></td>
     <td>2-pos Male Header</td>
-    <td>Used as the water sensor. Don't solder to board</td>
+    <td>Used as the water sensor. Don't solder to board as it normally would be. The pins should extend 9mm below the board.</td>
     <td>ebay etc.</td>
     <td>1</td>
   </tr>
