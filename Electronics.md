@@ -83,10 +83,19 @@ The electronics for the diameter sensor are based around an Arduino Nano. It is 
   <tr>
     <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Electronics Board.jpg" width="100" alt="Electronics Board"></td>
     <td>Electronics Board</td>
-    <td>Single sided board. Use Eagle CAD files to make yourself or order from your favorite supplier</td>
+    <td>Designed as a single sided board with jumper wires on the top layer or as a double sided board. Use Eagle CAD files to make yourself or order from your favorite supplier.</td>
     <td>Various</td>
     <td>1</td>
   </tr>
 
 </table>
+
+## Build Instructions
+**Step 1:** Solder all of the components except jumper wires and the water sensor wires to the board. 
+
+**Step 2:** If using a single sided board, solder the jumper wires into position on the top of the board. Note: The jumper wire connections can be seen in Eagle in the top layer of the board. 
+
+**Step 3:** If the diameter sensor will be used in a water bath, solder two a two position male header into the water sensor position. The pins should extend about 9 mm below the board so that they are as close as possible to the bottom of the casing. If the casing begins to fill with water, these pins need to be the first things to get wet. Possibly make them too long and then cut to size after test fitting. 
+
+
 
