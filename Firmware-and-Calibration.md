@@ -6,14 +6,13 @@ To keep the cost and size of the diameter sensor to a minimum, the diameter sens
 
 It is assumed that you are familiar with uploading code to an Arduino. If not, check the [Arduino-Getting Started](https://www.arduino.cc/en/Guide/HomePage) page.  It is also assumed that you are familiar with using Processing. If you need help with Processing, check the [Processing website](https://processing.org/).
 
-There are Four main steps to calibration: 
-1. Collimation
-2. Adjusting the filter
-3. Aligning the Laser with the Sensor
-4. Making the Map
+There are three main steps to calibration: 
+1. [Collimating the Laser](#collimating-the-laser)
+2. [Adjusting the Filter and Laser Rotation](#adjusting-the-filter-and-laser-rotation)
+3. [Making the Map](#making-the-map)
  
 
-### Collimating the Laser
+## Collimating the Laser
 The laser must be positioned at the focal point of the lens. This is done on Step **** of the assembly procedure. With the laser at the focal point of the lens, a collimated beam will be produced. 
 **Step 1:** With the laser installed in the Laser mount, insert the laser mount into the diameter sensor as far as it will go. 
 
@@ -27,12 +26,37 @@ The laser must be positioned at the focal point of the lens. This is done on Ste
 
 **Step 5:** Loosen the M3 screw that retains the laser enough that you can move the laser in the mounting hole.
 
-**Step 6** Move the laser in or out until it is at the focus of the lens. You will know it is at the focus when the image produced on a piece of paper held in the laser beam does not change size when you move the paper closer or farther away. The image will be circular when the paper is in between the two sides of the sensor and it will be a horizontal bar when the paper is behind the sensor. Make some marks on the paper so that you can be certain that the image isn't changing size.
+**Step 6** Move the laser in or out until it is at the focus of the lens. You will know it is at the focus when the image produced on a piece of paper held in the laser beam does not change size when you move the paper closer or farther away. The image will be circular when the paper is in between the two sides of the sensor. Rotate the laser so that the darker parts of the circle are at the top and bottom of the circle. This will help with the rotation later on. Move the paper behind the sensor side and the image will be a horizontal bar. Adjust the laser so that the bar is the same size even when the paper is a few feet away from the diameter sensor. You can make some marks on the paper to help determine that the image isn't changing size.
 
 **Step 7:** Tighten the M3 screw to hold the laser in place.
 
 **Step 8:** Re check the image to make sure the laser didn't move when tightening.
 
+## Adjusting the Filter and Laser Rotation
+The polarizing filter must be adjusted so that the laser does not saturate the sensor. Also the laser must be rotated so that the the 
 
+**Step 1:** Connect any wires that have not yet been connected to the board. These are: laser, Gnd(laser), SDA, SCL, +12 v, GND, A+, A-, B+, B-. Make sure all of the wires (except the laser wires) run through the holes on the sensor side back cover to avoid the need to remove the electronics later on.
+
+**Step 2:** Place the electronics board into the diameter sensor and slide it all of the way in.
+
+**Step 3:** Place a drop of hot glue on each side of the board to hold it in place. Don't add too much glue. You may need to remove the board at a later time.
+
+**Step 4:** Power the board using 12 v.
+
+**Step 5:** Connect the USB on the Arduino Nano to a PC. Make sure that "Diameter_Sensor_Calibration.ino" is loaded onto the Arduino Nano.
+
+**Step 6:** Open "Diameter_Sensor_UI.pde" in Processing and run it. You should see a graph showing the intensity of the laser on each of the pixels on the sensor.
+
+**Step 7:** Rotate the polarizing filter until the CCD isn't saturated on any of the pixels. This may be a bit of a compromise, because you also want the intensity for all of the pixels to be as high as possible. It is probably ok if a few pixels hit the top of the scale.
+
+**Step 8:** Loosen the laser just enough so that it can be rotated. Rotate the laser until the intensity isn't biased on one side or the other. Note: DO NOT MOVE THE LASER IN OR OUT OF THE MOUNTING HOLE. THIS WILL DESTROY THE COLLIMATION OF THE BEAM.
+
+**STEP 9:** Tighten the M3 screw so that the laser is locked in place.
+
+**Step 10:** Add a drop of hot glue to the edge of the polarizing filter to hold it in place. 
+
+Sorry for all of the hot glue. It will be removed from the design in the next revision.
+
+## Making the Map
 
 
