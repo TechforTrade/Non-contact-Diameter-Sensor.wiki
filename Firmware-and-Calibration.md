@@ -62,7 +62,18 @@ Due to a variety of potential factors (alignment, imperfect collimation, lens is
 
 **Step 1** Make sure all of the diameter sensor covers are in place. The usb port on the Arduino Nano should be accessible and the wires for the stepper motor and usb should be lead through the back cover.
 
-**Step 2:** Clamp the diameter sensor into the calibration device as shown in the image below. Center the the diameter sensor so that the filament is in the middle between the laser and sensor. Measurements taken will tend to be the best when taken in the area where calibration is done.
+**Step 2:** Measure a standard piece of filament to the nearest 1/100th of a mm and record the value. then clamp the standard into the filament holder on the calibration setup.
 
-![Calibration Setup](https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Calibration-Setup.JPG "Calibration Setup")
+**Step 3:** Clamp the diameter sensor into the calibration device as shown in the image below. Center the the diameter sensor so that the filament is in the middle between the laser and sensor. Measurements taken will tend to be the best when taken in the area where calibration is done.
 
+<img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Calibration Setup.JPG" alt="Calibration Setup" width="400"/>
+
+**Step 4:** Attach the wires (A+, A-, B+, B-) coming from the stepper driver to the stepper motor on the calibration setup.
+
+**Step 5:** Make sure that "Diameter_Sensor_Calibration.ino" is loaded onto the Arduino Nano.
+
+**Step 6:** Power the board via the 12 volt input.
+
+**Step 7:** Open "Diameter_Sensor_UI.pde" in Processing. On line 90, change the value of filamentDia to the diameter of your standard.
+
+**Step 8:** Connect the Arduino Nano to the PC with a USB cable and run the sketch. You should see a graph of the pixel intensities. 
