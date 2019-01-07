@@ -58,5 +58,11 @@ The polarizing filter must be adjusted so that the laser does not saturate the s
 Sorry for all of the hot glue. It will be removed from the design in the next revision.
 
 ## Making the Map
+Due to a variety of potential factors (alignment, imperfect collimation, lens issues, etc.), the shadow of the filament detected by the diameter sensor might not be exactly what is expected. To help remedy this, a map is made between what is expected and what is actually observed using a standard piece of filament. Then a map is created between the two. Later, when a piece of filament is measured, the map is used to improve the value for the diameter of the filament.
 
+**Step 1** Make sure all of the diameter sensor covers are in place. The usb port on the Arduino Nano should be accessible and the wires for the stepper motor and usb should be lead through the back cover.
+
+**Step 2:** Clamp the diameter sensor into the calibration device as shown in the image below. Center the the diameter sensor so that the filament is in the middle between the laser and sensor. Measurements taken will tend to be the best when taken in the area where calibration is done.
+
+![Calibration Jig](https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Calibration-Setup.jpg "Calibration Setup")
 
