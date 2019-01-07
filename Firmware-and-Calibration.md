@@ -64,5 +64,5 @@ Due to a variety of potential factors (alignment, imperfect collimation, lens is
 
 **Step 2:** Clamp the diameter sensor into the calibration device as shown in the image below. Center the the diameter sensor so that the filament is in the middle between the laser and sensor. Measurements taken will tend to be the best when taken in the area where calibration is done.
 
-![Calibration Jig](https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Calibration-Setup.jpg "Calibration Setup")
+![Calibration Setup](https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Calibration-Setup.JPG "Calibration Setup")
 
