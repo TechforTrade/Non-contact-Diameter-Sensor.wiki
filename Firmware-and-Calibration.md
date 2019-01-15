@@ -1,12 +1,12 @@
 ## Introduction
-To keep the cost and size of the diameter sensor to a minimum, the diameter sensor was designed using low cost components such as an Arduino Nano, low cost laser diode and a lens for Google Cardboard. Use of these components makes calibration a bit of a process. Do to the limited memory and speed of the Arduino Nano, there are two pieces of firmware. One for calibration and one for normal use. Also, because the diameter sensor lacks its own user interface, Processing is used to display data from the diameter sensor during the calibration process. The files are all located in the firmware folder.
+The diameter sensor was designed using low cost components such as an Arduino Nano, low cost laser diode and a lens for Google Cardboard. Use of these components makes calibration a bit of a process. Do to the limited memory and speed of the Arduino Nano, there are two pieces of firmware. One for calibration and one for normal use. Also, because the diameter sensor lacks its own user interface, Processing is used to display data from the diameter sensor during the calibration process. The files are all located in the firmware folder.
 **1. Diameter_Sensor** - This is loaded onto the Arduino Nano and used to run the diameter sensor after it has been calibrated.
 **2. Diameter_Sensor_Calibration** - This is loaded onto the Arduino Nano and used to run the diameter sensor during calibration.
 **3. Diameter_Sensor_UI** - This code is written in Processing and is used to collect calibration data from the Arduino Nano and then work it up once calibration is complete.
 
 It is assumed that you are familiar with uploading code to an Arduino. If not, check the [Arduino-Getting Started](https://www.arduino.cc/en/Guide/HomePage) page.  It is also assumed that you are familiar with using Processing. If you need help with Processing, check the [Processing website](https://processing.org/). You can also just contact us for help. Don't be shy.
 
-There are three main steps to calibration: 
+To calibrate the diameter sensor, complete the following three steps. The first two must be completed during the assembly of the diameter sensor: 
 1. [Collimating the Laser](#collimating-the-laser)
 2. [Adjusting the Filter and Laser Rotation](#adjusting-the-filter-and-laser-rotation)
 3. [Making the Map](#making-the-map)
