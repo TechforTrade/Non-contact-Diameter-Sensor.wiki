@@ -1,8 +1,12 @@
 ## Introduction
 The diameter sensor was designed using low cost components such as an Arduino Nano, low cost laser diode and a lens for Google Cardboard. Use of these components makes calibration a bit of a process. Do to the limited memory and speed of the Arduino Nano, there are two pieces of firmware. One for calibration and one for normal use. Also, because the diameter sensor lacks its own user interface, Processing is used to display data from the diameter sensor during the calibration process. The files are all located in the firmware folder.
-**1. Diameter_Sensor** - This is loaded onto the Arduino Nano and used to run the diameter sensor after it has been calibrated.
-**2. Diameter_Sensor_Calibration** - This is loaded onto the Arduino Nano and used to run the diameter sensor during calibration.
-**3. Diameter_Sensor_UI** - This code is written in Processing and is used to collect calibration data from the Arduino Nano and then work it up once calibration is complete.
+
+**1. Diameter_Sensor.ino** - For the Arduino Nano, this is used to run the diameter sensor after it has been calibrated.
+
+**2. Diameter_Sensor_Calibration.ino** - For the Arduino Nano, this is used to run the diameter sensor during calibration.
+
+**3. Diameter_Sensor_UI.pde** - This code is written in Processing, run from a computer to collect calibration data from the during the calibration process.
+
 
 It is assumed that you are familiar with uploading code to an Arduino. If not, check the [Arduino-Getting Started](https://www.arduino.cc/en/Guide/HomePage) page.  It is also assumed that you are familiar with using Processing. If you need help with Processing, check the [Processing website](https://processing.org/). You can also just contact us for help. Don't be shy.
 
@@ -11,6 +15,7 @@ To calibrate the diameter sensor, complete the following three steps. The first 
 2. [Adjusting the Filter and Laser Rotation](#adjusting-the-filter-and-laser-rotation)
 3. [Making the Map](#making-the-map)
  
+**NOTE:** The optical components of the diameter sensor must be  **VERY CLEAN** and free of scratches. Do not get finger prints on the lens, polarizing filter, sensor or glass window. Handle all components by their edges. If necessary clean the components prior to installation.
 
 ## Collimating the Laser
 The laser must be positioned at the focal point of the lens. This is done on Step **** of the assembly procedure. With the laser at the focal point of the lens, a collimated beam will be produced. 
@@ -26,7 +31,7 @@ The laser must be positioned at the focal point of the lens. This is done on Ste
 
 **Step 5:** Loosen the M3 screw that retains the laser enough that you can move the laser in the mounting hole.
 
-**Step 6** Move the laser in or out until it is at the focus of the lens. You will know it is at the focus when the image produced on a piece of paper held in the laser beam does not change size when you move the paper closer or farther away. The image will be circular when the paper is in between the two sides of the sensor. Rotate the laser so that the darker parts of the circle are at the top and bottom of the circle. This will help with the rotation later on. Move the paper behind the sensor side and the image will be a horizontal bar. Adjust the laser so that the bar is the same size even when the paper is a few feet away from the diameter sensor. You can make some marks on the paper to help determine that the image isn't changing size.
+**Step 6** Move the laser in or out until it is at the focus of the lens. You will know it is at the focus when the image produced on a piece of paper held in the laser beam does not change size when you move the paper closer or farther away. The image should be bar shaped. Rotate the laser so that the bar is lined up with the slit in the sensor side. Doing so ensures that the intensity of the light will be even across the sensor. Adjust the laser so that the bar is the same size even when the paper is a few feet away from the diameter sensor. You can make some marks on the paper to help determine that the image isn't changing size. 
 
 **Step 7:** Tighten the M3 screw to hold the laser in place.
 
@@ -45,11 +50,13 @@ The polarizing filter must be adjusted so that the laser does not saturate the s
 
 **Step 5:** Connect the USB on the Arduino Nano to a PC. Make sure that "Diameter_Sensor_Calibration.ino" is loaded onto the Arduino Nano.
 
-**Step 6:** Open "Diameter_Sensor_UI.pde" in Processing and run it. You should see a graph showing the intensity of the laser on each of the pixels on the sensor.
+**Step 6:** Open "Diameter_Sensor_UI.pde" in Processing and run it. You should see a graph showing the intensity of the laser measured by each of the pixels on the sensor.
 
-**Step 7:** Rotate the polarizing filter until the CCD isn't saturated on any of the pixels. This may be a bit of a compromise, because you also want the intensity for all of the pixels to be as high as possible. It is probably ok if a few pixels hit the top of the scale.
+**Step 7:** Place the polarizing filter into its groove in front of the lens. 
 
-**Step 8:** Loosen the laser just enough so that it can be rotated. Rotate the laser until the intensity isn't biased on one side or the other. Note: DO NOT MOVE THE LASER IN OR OUT OF THE MOUNTING HOLE. THIS WILL DESTROY THE COLLIMATION OF THE BEAM.
+**Step 8** Rotate the polarizing filter until the only a couple of the pixels measure intensities at the top of the scale above 1000. The goal here is to make sure that the sensor isn't saturating but also to make sure that there is as much intensity as possible to provide contrast with the shadow of the filament. 
+
+**Step 8:** If you notice that one side of the ccd array is consistently measuring higher intensities than the other, the laser will need to be rotated to provide an unbiased background. After rotating the laser, the polarizing filter will have to be re adjusted. Note: DO NOT MOVE THE LASER IN OR OUT OF THE MOUNTING HOLE. THIS WILL DESTROY THE COLLIMATION OF THE BEAM.
 
 **STEP 9:** Tighten the M3 screw so that the laser is locked in place.
 
@@ -58,11 +65,13 @@ The polarizing filter must be adjusted so that the laser does not saturate the s
 Sorry for all of the hot glue. It will be removed from the design in the next revision.
 
 ## Making the Map
-Due to a variety of potential factors (alignment, imperfect collimation, lens issues, etc.), the shadow of the filament detected by the diameter sensor might not be exactly what is expected. To help remedy this, a map is made between what is expected and what is actually observed using a standard piece of filament. Then a map is created between the two. Later, when a piece of filament is measured, the map is used to improve the value for the diameter of the filament.
+Due to a variety of potential factors (alignment, imperfect collimation, lens issues, etc.), the shadow of the filament detected by the diameter sensor might not be exactly the same size as the filament. To help remedy this, a map is made between what is expected and what is actually observed using a standard piece of filament. Then a map is created between the two. Later, when a piece of filament is measured, the map is used to improve the value for the diameter of the filament.
+
+**NOTE:** Any time the sensor or laser is removed the diameter sensor will have to be recalibrated.
 
 **Step 1** Make sure all of the diameter sensor covers are in place. The usb port on the Arduino Nano should be accessible and the wires for the stepper motor and usb should be lead through the back cover.
 
-**Step 2:** Measure a standard piece of filament to the nearest 1/100th of a mm and record the value. then clamp the standard into the filament holder on the calibration setup.
+**Step 2:** Measure a standard piece of filament to the nearest 1/100th of a mm and record the value. then clamp the standard into the filament holder on the calibration device.
 
 **Step 3:** Clamp the diameter sensor into the calibration device as shown in the image below. Center the the diameter sensor so that the filament is in the middle between the laser and sensor. Measurements taken will tend to be the best when taken in the area where calibration is done.
 
@@ -76,4 +85,10 @@ Due to a variety of potential factors (alignment, imperfect collimation, lens is
 
 **Step 7:** Open "Diameter_Sensor_UI.pde" in Processing. On line 90, change the value of filamentDia to the diameter of your standard.
 
-**Step 8:** Connect the Arduino Nano to the PC with a USB cable and run the sketch. You should see a graph of the pixel intensities. 
+**Step 8:** Connect the Arduino Nano to the PC with a USB cable and run the sketch. You should see a graph of the pixel intensities as you did when adjusting the polarizing filter. 
+
+**Step 9** If you don't see the shadow of the filament standard, rotate the lead screw by hand until the shadow is fully in view.
+
+**Step 10:** To start the calibration scan press '1'. The calibration device will now move the filament to its home position. It will then move to the background position with the filament to the side of the sensor. After the background is collected, the filament will be moved back to the home position and the scan will begin. The filament is moved across the entire sensor while intensity data is collected.
+
+**Step 11** When the scan is complete, press 'p' to create the a sensor map that can be used by Processing. Then press 'c' to create a map that can be used by Arduino.
