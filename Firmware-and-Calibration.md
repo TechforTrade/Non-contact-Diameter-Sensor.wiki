@@ -65,9 +65,9 @@ The polarizing filter must be adjusted so that the laser does not saturate the s
 Sorry for all of the hot glue. It will be removed from the design in the next revision.
 
 ## Making the Map
-Due to a variety of potential factors (alignment, imperfect collimation, lens issues, etc.), the shadow of the filament detected by the diameter sensor might not be exactly the same size as the filament. To help remedy this, a map is made between what is expected and what is actually observed using a standard piece of filament. Then a map is created between the two. Later, when a piece of filament is measured, the map is used to improve the value for the diameter of the filament.
+Due to a variety of potential factors (alignment, imperfect collimation, lens issues, etc.), the shadow of the filament detected by the diameter sensor might not be exactly the same size as the filament. To help remedy this, a map is made between the actual and expected locations of the left and right edge of the shadow using a standard piece of filament. 
 
-**NOTE:** Any time the sensor or laser is removed the diameter sensor will have to be recalibrated.
+**NOTE:** Any time the sensor, laser or polarizing filter is removed the diameter sensor will have to be recalibrated.
 
 **Step 1** Make sure all of the diameter sensor covers are in place. The usb port on the Arduino Nano should be accessible and the wires for the stepper motor and usb should be lead through the back cover.
 
