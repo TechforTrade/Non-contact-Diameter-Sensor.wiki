@@ -250,7 +250,11 @@ Go to [Making the Non-contact Diameter Sensor Parts](https://github.com/TechforT
 
 **Step 6:** Keeping the electronics board off to the side of the diameter sensor, connect the laser to the board and adjust the laser so that it is at the focal point of the lens. Go to the [Firmware and Calibration](https://github.com/TechforTrade/Non-contact-Diameter-Sensor/wiki/Firmware-and-Calibration#collimating-the-laser) page for more detail about this step.
 
-**Step 7:** 
+**Step 7:** Route the stepper motor wires (A+, A-, B+, B-), SDA, SCL, 12V, and GND through the back cover (not shown) and connect them to the electronics board. Insert the board into the diameter sensor as far as it will go and secure it in place with two drops of hot glue.
+
+**Step 8:** Snap the polarizing filter into the groove on the laser side of the diameter sensor. Then adjust the rotation of the laser and polarizing filter as described on the [Firmware and Calibration](https://github.com/TechforTrade/Non-contact-Diameter-Sensor/wiki/Firmware-and-Calibration#adjusting-the-filter-and-laser-rotation) page. **Note:** Do this without leaving finger prints on the filter. Possibly use gloves. Avoid touching the filter in the middle. Only touch at the edges.
+
+**
 <!-- End Steps section-->
 <!-- Begin Image Attribution section -->
 ***
