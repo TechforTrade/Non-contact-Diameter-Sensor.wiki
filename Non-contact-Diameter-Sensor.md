@@ -244,7 +244,13 @@ Go to [Making the Non-contact Diameter Sensor Parts](https://github.com/TechforT
 
 **Step3:** Make sure that the lens is clean and free of scratches, place it into the laser side and fix it in place with 3 or 4 spots of hot glue around the edges. Use just enough to secure the lens, but little enough that it isn't too difficult to remove it you need to do so later on.
 
-**Step4:** Assemble the laser mount. First press a nut into the clamp and then 
+**Step 4:** Assemble the laser mount. First press a nut into "Laser Clamp B" and then use a M3 socket cap screw to attach both laser clamps to the laser mount. Insert the laser into the mount such that the wires are on the same side as the head of the socket cap screw.
+
+**Step 5:** Route the wires for the laser through the aluminum bar and out the opposite side of the sensor and insert the laser mount assembly into the diameter sensor. Slide it in as far as it will go and then secure it with 2 drops of hot glue.
+
+**Step 6:** Keeping the electronics board off to the side of the diameter sensor, connect the laser to the board and adjust the laser so that it is at the focal point of the lens. Go to the [Firmware and Calibration](https://github.com/TechforTrade/Non-contact-Diameter-Sensor/wiki/Firmware-and-Calibration#collimating-the-laser) page for more detail about this step.
+
+**Step 7:** 
 <!-- End Steps section-->
 <!-- Begin Image Attribution section -->
 ***
