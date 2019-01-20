@@ -254,7 +254,20 @@ Go to [Making the Non-contact Diameter Sensor Parts](https://github.com/TechforT
 
 **Step 8:** Snap the polarizing filter into the groove on the laser side of the diameter sensor. Then adjust the rotation of the laser and polarizing filter as described on the [Firmware and Calibration](https://github.com/TechforTrade/Non-contact-Diameter-Sensor/wiki/Firmware-and-Calibration#adjusting-the-filter-and-laser-rotation) page. **Note:** Do this without leaving finger prints on the filter. Possibly use gloves. Avoid touching the filter in the middle. Only touch at the edges.
 
-**
+**Step 9:** Using a **small** amount of epoxy, glue the window into the front cover for the sensor side.
+
+**Step 10:** Attach the front cover to the sensor side using screws. If the diameter sensor is to be used in the water, add some silicone to the mating surfaces.
+
+**Step 11:** Using a **small** amount of epoxy, glue the window into the front cover for the laser side.
+
+**Step 12:** Attach the front cover to the laser side using screws. If the diameter sensor is to be used in the water, add some silicone to the mating surfaces. Make sure to line up the slot with the sensor.
+
+**Step 13:** Attach the back cover to the laser side using screws. If the diameter sensor is to be used in the water, add some silicone to the mating surfaces.
+
+**Step 14:** Attach the back cover to the sensor side using screws. If the diameter sensor is to be used in the water, add some silicone to the mating surfaces. Make sure that the wires are lead through the holes in the back cover and that a usb cable can be attached to the Adruino when the cover is in place.
+
+The diameter sensor is now complete. 
+
 <!-- End Steps section-->
 <!-- Begin Image Attribution section -->
 ***
