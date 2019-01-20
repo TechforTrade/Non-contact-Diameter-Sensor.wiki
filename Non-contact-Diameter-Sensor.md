@@ -237,13 +237,21 @@ Go to [Making the Non-contact Diameter Sensor Parts](https://github.com/TechforT
 <!-- End scripted assembly video image link -->
 
 <!-- Begin Steps section -->
+### Assembly Steps
+**Step 1:** Tap the aluminum bar into the laser side of the diameter sensor making sure that the holes for wire routing are facing the correct direction. Place a block of wood on the aluminum to keep it from being damaged. The fit should be fairly tight. **Hint:** Make a scratch on the bar that will show when the bar has been fully inserted.
+
+**Step 2:** Tap the aluminum bar into the sensor side of the diameter sensor as done for the laser side.
+
+**Step3:** Make sure that the lens is clean and free of scratches, place it into the laser side and fix it in place with 3 or 4 spots of hot glue around the edges. Use just enough to secure the lens, but little enough that it isn't too difficult to remove it you need to do so later on.
+
+**Step4:** Assemble the laser mount. First press a nut into the clamp and then 
 <!-- End Steps section-->
 <!-- Begin Image Attribution section -->
 ***
 ### Attributions for images used on this page
 
 * By <a href="//commons.wikimedia.org/wiki/User:Benjamint444" title="User:Benjamint444">Benjamint444</a> - <span class="int-own-work" lang="en">Own work</span>, <a href="http://creativecommons.org/licenses/by-sa/3.0/" title="Creative Commons Attribution-Share Alike 3.0">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=5559788">Link</a>
-* By <a href="//commons.wikimedia.org/w/index.php?title=User:Davidhv22&amp;action=edit&amp;redlink=1" class="new" title="User:Davidhv22 (page does not exist)">Davidhv22</a> - Elaboración propia, <a href="http://www.gnu.org/copyleft/fdl.html" title="GNU Free Documentation License">GFDL</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=15474822">Link</a>
+* By <a href="//commons.wikimedia.org/w/index.php?title=User:Davidhv22&amp;action=edit&amp;redlink=1" class="new" title="User:Davidhv22 (page does not exist)">Davidhv22</a> - ElaboraciÃ³n propia, <a href="http://www.gnu.org/copyleft/fdl.html" title="GNU Free Documentation License">GFDL</a>, <a href="https://commons.wikimedia.org/w/index.php?curid=15474822">Link</a>
 * Taktoa [<a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a> or <a href="http://www.gnu.org/copyleft/fdl.html">GFDL</a>], <a href="https://commons.wikimedia.org/wiki/File:FiveMinEpoxy.jpg">from Wikimedia Commons</a>
 * By The original uploader was SCEhardt at  Wikipedia. (Derived from w:File:Schraubenzieher.jpg) [Public domain], <a href="https://commons.wikimedia.org/wiki/File:Phillips_screwdriver.jpg">via Wikimedia Commons</a>
 <!-- End Image Attribution section -->
