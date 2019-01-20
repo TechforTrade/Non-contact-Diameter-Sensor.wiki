@@ -266,7 +266,7 @@ Go to [Making the Non-contact Diameter Sensor Parts](https://github.com/TechforT
 
 **Step 14:** Attach the back cover to the sensor side using screws. If the diameter sensor is to be used in the water, add some silicone to the mating surfaces. Make sure that the wires are lead through the holes in the back cover and that a usb cable can be attached to the Adruino when the cover is in place.
 
-The diameter sensor is now complete. 
+The diameter sensor is now complete. Continue to the [Firmware and Calibration](https://github.com/TechforTrade/Non-contact-Diameter-Sensor/wiki/Firmware-and-Calibration#making-the-map) page to make the map for the diameter sensor.
 
 <!-- End Steps section-->
 <!-- Begin Image Attribution section -->
