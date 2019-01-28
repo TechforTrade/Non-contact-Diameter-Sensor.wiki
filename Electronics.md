@@ -42,7 +42,7 @@ The electronics for the diameter sensor are based around an Arduino Nano. It is 
     <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/7x2 Right Angle Header.jpg" width="100" alt="7x2 Right Angle Header"></td>
     <td>7x2 Right Angle Header</td>
     <td>In a pinch one might be made by bending extended leads on a two row female header. See CAD file.</td>
-    <td>Digikey</td>
+    <td>Digikey ED58435-ND</td>
     <td>1</td>
   </tr>
   <tr>
