@@ -6,6 +6,7 @@ The Non-Contact Diameter Sensor was developed as a low cast method for measuring
 The following links describe how to build and assemble the diameter sensor. In the final stages of the building process, it will need to be calibrated. To calibrate the sensor, a calibration tool must also be built:
 
 * [Non-contact Diameter Sensor](https://github.com/TechforTrade/Non-contact-Diameter-Sensor/wiki/Non-contact-Diameter-Sensor)
+* [Calibration Tool](https://github.com/TechforTrade/Non-contact-Diameter-Sensor/wiki/Calibration-Tool)
 * [Electronics](https://github.com/TechforTrade/Non-contact-Diameter-Sensor/wiki/Electronics)
 * [Firmware and Calibration](https://github.com/TechforTrade/Non-contact-Diameter-Sensor/wiki/Firmware-and-Calibration)
 
