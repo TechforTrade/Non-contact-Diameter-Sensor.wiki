@@ -91,11 +91,17 @@ The electronics for the diameter sensor are based around an Arduino Nano. It is 
 </table>
 
 ## Build Instructions
-**Step 1:** Solder all of the components except jumper wires and the water sensor wires to the board. 
+**Step 1:** Solder all of the components except jumper wires and the water sensor wire to the board. 
 
 **Step 2:** If using a single sided board, solder the jumper wires into position on the top of the board. Note: The jumper wire connections can be seen in Eagle in the top layer of the board. 
 
-**Step 3:** If the diameter sensor will be used in a water bath, solder two a two position male header into the water sensor position. The pins should extend about 9 mm below the board so that they are as close as possible to the bottom of the casing. If the casing begins to fill with water, these pins need to be the first things to get wet. Possibly make them too long and then cut to size after test fitting. 
+**Step 3:** If the diameter sensor will be used in a water bath, solder two a two position male header into the water sensor position. The pins should extend about 9 mm below the board so that they are as close as possible to the bottom of the casing. If the casing begins to fill with water, these pins need to be the first things to get wet. Possibly make them too long and then cut to size after test fitting.
+
+**Step 4:** After soldering the components into place on the board, it might be a good idea to do some testing to avoid damaging components when the electronics are powered up. This should only take a few minutes. Set your multimeter to the continuity setting so that it beeps if you find a short and do the following:
+
+* Make sure each header pin is not shorted to either of its neighbors.
+* Make sure that the 5V, 12V and ground traces are not shorted to each other.
+* Make sure that none of the header pins are shorted to 5V, 12V or ground unless they are supposed to be.
 
 
 
