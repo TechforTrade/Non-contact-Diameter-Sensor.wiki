@@ -84,7 +84,7 @@ The electronics for the diameter sensor are based around an Arduino Nano. It is 
     <td><img src="https://github.com/TechforTrade/Non-contact-Diameter-Sensor/blob/master/img/Electronics Board.jpg" width="100" alt="Electronics Board"></td>
     <td>Electronics Board</td>
     <td>Designed as a single sided board with jumper wires on the top layer or as a double sided board. Use Eagle CAD files to make yourself or order from your favorite supplier.</td>
-    <td>Various</td>
+    <td><a href = "https://drive.google.com/uc?export=download&id=1ROSMUe2ObyLpfTkZ4DloDRcEHt5JMdwZ">sch</a>, <a href="https://drive.google.com/uc?export=download&id=1Y-cdEFA8wVS9S_NvfLH16-PRiq26Zhdp">brd</a></td>
     <td>1</td>
   </tr>
 
